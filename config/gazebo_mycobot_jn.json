@@ -1,0 +1,65 @@
+{
+  "descripcion": "myCobot280 Jetson Nano: geometría/cinemática oficial, dinámica aproximada no validada en hardware",
+  "joint_names": [
+    "joint2_to_joint1",
+    "joint3_to_joint2",
+    "joint4_to_joint3",
+    "joint5_to_joint4",
+    "joint6_to_joint5",
+    "joint6output_to_joint6"
+  ],
+  "action_name": "/arm_controller/follow_joint_trajectory",
+  "limites_deg": [
+    [
+      -167.99,
+      167.99
+    ],
+    [
+      -139.99,
+      139.99
+    ],
+    [
+      -149.99,
+      149.99
+    ],
+    [
+      -149.99,
+      149.99
+    ],
+    [
+      -154.99,
+      159.99
+    ],
+    [
+      -179.99,
+      179.99
+    ]
+  ],
+  "poses_deg": {
+    "home": [
+      0,
+      -60,
+      0,
+      0,
+      0,
+      0
+    ],
+    "A": [
+      35,
+      -60,
+      0,
+      0,
+      0,
+      0
+    ],
+    "B": [
+      -35,
+      -60,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "segundos_por_tramo": 3.0
+}

@@ -1,0 +1,4 @@
+# Además de los requirements.txt originales; usar el mismo entorno de la práctica.
+Pillow>=9,<13
+imageio-ffmpeg>=0.5,<1
+scipy>=1.10,<1.14

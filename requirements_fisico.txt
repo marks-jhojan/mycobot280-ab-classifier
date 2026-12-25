@@ -1,0 +1,2 @@
+# Solo necesario para la conexión serial con el equipo físico.
+pymycobot>=3.9,<5

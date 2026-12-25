@@ -1,0 +1,18 @@
+{
+  "n_pruebas": 10,
+  "clasificaciones_correctas": 10,
+  "cajas_elevadas": 10,
+  "colocaciones_en_bandeja_correcta": 10,
+  "retornos_confirmados": 10,
+  "trayectorias_confirmadas": 100,
+  "fuente": "Interfaz Tk, demostración automatizada de diez casos originales; no mediciones físicas",
+  "agarre": "unión temporal ideal; contacto/fricción entre pinza y cartón no simulados",
+  "controles_gui": {
+    "enter_rechaza_70x25": true,
+    "enter_envia_pieza": true,
+    "envio_duplicado_bloqueado": true,
+    "id_operacion_cancelada": "UI_6bc6e68508",
+    "parada_confirmada_sin_completado": true,
+    "correcto": true
+  }
+}

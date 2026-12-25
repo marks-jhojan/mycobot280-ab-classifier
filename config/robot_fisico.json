@@ -1,0 +1,11 @@
+{
+  "descripcion": "PLANTILLA. Registrar home, A y B con el robot del laboratorio antes de clase.",
+  "puerto": "/dev/ttyACM0",
+  "baudrate": 115200,
+  "validado_en_robot": false,
+  "joint_names": ["j1", "j2", "j3", "j4", "j5", "j6"],
+  "limites_deg": [[-168,168],[-135,135],[-150,150],[-145,145],[-155,160],[-180,180]],
+  "poses_deg": {"home": null, "A": null, "B": null},
+  "velocidad_porcentaje": 10,
+  "segundos_por_tramo": 3.0
+}

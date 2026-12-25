@@ -1,0 +1,147 @@
+{"id": "", "fase": "listo", "detalle": "Introduce ancho y largo y pulsa Enter.", "backend": "gazebo_pick_place", "timestamp": 1792550375.1135032}
+{"id": "UI_11dc4bf844", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550384.2598786, "ancho_mm": 20.0, "largo_mm": 45.0}
+{"id": "UI_11dc4bf844", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550384.3223848}
+{"id": "UI_11dc4bf844", "fase": "predicho", "detalle": "Destino elegido por el modelo: A", "backend": "gazebo_pick_place", "timestamp": 1792550384.8444679, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550384.8451562, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550385.9154608, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550387.4688184, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550389.2222142, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550390.311163, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550392.102183, "altura_observada_m": 0.16999169862917823, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550392.1030297, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550395.267236, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "colocada", "detalle": "Caja observada dentro de la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550398.689404, "posicion_observada_m": [0.09989972632794748, 0.149260777778106, 0.050997999506513736], "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550398.6905422, "clase": "A"}
+{"id": "UI_11dc4bf844", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550400.2623677, "posicion_observada_m": [0.09989972632794748, 0.149260777778106, 0.050997999506513736], "conteos": {"A": 1, "B": 0}, "clase": "A"}
+{"id": "UI_ca7357b2a0", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550401.6000993, "ancho_mm": 42.0, "largo_mm": 25.0}
+{"id": "UI_ca7357b2a0", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550401.7827978}
+{"id": "UI_ca7357b2a0", "fase": "predicho", "detalle": "Destino elegido por el modelo: B", "backend": "gazebo_pick_place", "timestamp": 1792550402.3046923, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550402.305374, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550403.3745203, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550404.9274724, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550406.681941, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550407.7720087, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550409.5484161, "altura_observada_m": 0.1699917557046208, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550409.549028, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550412.6557062, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "colocada", "detalle": "Caja observada dentro de la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550416.03757, "posicion_observada_m": [0.09938210855150063, -0.1495991911641991, 0.050998379188988766], "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550416.0392418, "clase": "B"}
+{"id": "UI_ca7357b2a0", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550417.6111867, "posicion_observada_m": [0.09938210855150063, -0.1495991911641991, 0.050998379188988766], "conteos": {"A": 1, "B": 1}, "clase": "B"}
+{"id": "UI_fb4e7d6c5b", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550418.917551, "ancho_mm": 24.0, "largo_mm": 48.0}
+{"id": "UI_fb4e7d6c5b", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550419.0395992}
+{"id": "UI_fb4e7d6c5b", "fase": "predicho", "detalle": "Destino elegido por el modelo: A", "backend": "gazebo_pick_place", "timestamp": 1792550419.56129, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550419.562058, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550420.6316104, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550422.2043297, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550423.9767504, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550425.0662262, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550426.8398695, "altura_observada_m": 0.16999256886184425, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550426.8406124, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550429.983683, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "colocada", "detalle": "Caja observada dentro de la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550433.3455856, "posicion_observada_m": [0.09861729376244556, 0.1451157613667721, 0.06297596574369228], "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550433.3461719, "clase": "A"}
+{"id": "UI_fb4e7d6c5b", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550434.8992262, "posicion_observada_m": [0.09861729376244556, 0.1451157613667721, 0.06297596574369228], "conteos": {"A": 2, "B": 1}, "clase": "A"}
+{"id": "UI_0bd99b90ac", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550436.1356878, "ancho_mm": 45.0, "largo_mm": 23.0}
+{"id": "UI_0bd99b90ac", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550436.2979949}
+{"id": "UI_0bd99b90ac", "fase": "predicho", "detalle": "Destino elegido por el modelo: B", "backend": "gazebo_pick_place", "timestamp": 1792550436.8203418, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550436.8212497, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550437.8891945, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550439.461008, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550441.214893, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550442.3046017, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550444.0790381, "altura_observada_m": 0.16999172656091796, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550444.0796707, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550447.2223458, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "colocada", "detalle": "Caja observada dentro de la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550450.5846028, "posicion_observada_m": [0.09939874897310196, -0.14002759858633637, 0.05695312218032603], "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550450.585324, "clase": "B"}
+{"id": "UI_0bd99b90ac", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550452.138557, "posicion_observada_m": [0.09939874897310196, -0.14002759858633637, 0.05695312218032603], "conteos": {"A": 2, "B": 2}, "clase": "B"}
+{"id": "UI_5826ff5f79", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550453.419131, "ancho_mm": 18.0, "largo_mm": 37.0}
+{"id": "UI_5826ff5f79", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550453.5610971}
+{"id": "UI_5826ff5f79", "fase": "predicho", "detalle": "Destino elegido por el modelo: A", "backend": "gazebo_pick_place", "timestamp": 1792550454.083355, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550454.0839436, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550455.1528246, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550456.7257462, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550458.4798026, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550459.5679908, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550461.3419554, "altura_observada_m": 0.16998336467782119, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550461.3426049, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550464.4671447, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "colocada", "detalle": "Caja observada dentro de la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550467.8324232, "posicion_observada_m": [0.12226602214584055, 0.14501622461131147, 0.053997902987055146], "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550467.8331258, "clase": "A"}
+{"id": "UI_5826ff5f79", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550469.3866115, "posicion_observada_m": [0.12226602214584055, 0.14501622461131147, 0.053997902987055146], "conteos": {"A": 3, "B": 2}, "clase": "A"}
+{"id": "UI_19856b58fb", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550470.641656, "ancho_mm": 38.0, "largo_mm": 29.0}
+{"id": "UI_19856b58fb", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550470.8240788}
+{"id": "UI_19856b58fb", "fase": "predicho", "detalle": "Destino elegido por el modelo: B", "backend": "gazebo_pick_place", "timestamp": 1792550471.3459303, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550471.3466318, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550472.4147182, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550473.973529, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550475.7272885, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550476.8157742, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550478.5895379, "altura_observada_m": 0.169986264538797, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550478.5902886, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550481.7152238, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "colocada", "detalle": "Caja observada dentro de la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550485.0974262, "posicion_observada_m": [0.09987591526914498, -0.13725742328413285, 0.060210838742814125], "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550485.0980566, "clase": "B"}
+{"id": "UI_19856b58fb", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550486.6696272, "posicion_observada_m": [0.09987591526914498, -0.13725742328413285, 0.060210838742814125], "conteos": {"A": 3, "B": 3}, "clase": "B"}
+{"id": "UI_e284df7bec", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550487.9246342, "ancho_mm": 27.0, "largo_mm": 43.0}
+{"id": "UI_e284df7bec", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550488.0873497}
+{"id": "UI_e284df7bec", "fase": "predicho", "detalle": "Destino elegido por el modelo: A", "backend": "gazebo_pick_place", "timestamp": 1792550488.6093829, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550488.6102672, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550489.678772, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550491.2337508, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550492.987791, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550494.0773675, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550495.8514373, "altura_observada_m": 0.17000428957797703, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550495.8532267, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550498.9774454, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "colocada", "detalle": "Caja observada dentro de la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550502.3595653, "posicion_observada_m": [0.05761516216688672, 0.1480963708649881, 0.05099523790620465], "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550502.3603747, "clase": "A"}
+{"id": "UI_e284df7bec", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550503.9139278, "posicion_observada_m": [0.05761516216688672, 0.1480963708649881, 0.05099523790620465], "conteos": {"A": 4, "B": 3}, "clase": "A"}
+{"id": "UI_b9e67bb368", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550505.1974726, "ancho_mm": 35.0, "largo_mm": 22.0}
+{"id": "UI_b9e67bb368", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550505.360169}
+{"id": "UI_b9e67bb368", "fase": "predicho", "detalle": "Destino elegido por el modelo: B", "backend": "gazebo_pick_place", "timestamp": 1792550505.8818858, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550505.8830044, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550506.9522893, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550508.5243237, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550510.2781248, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550511.3672495, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550513.141899, "altura_observada_m": 0.16999215033988027, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550513.1425476, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550516.2679267, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "colocada", "detalle": "Caja observada dentro de la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550519.6487362, "posicion_observada_m": [0.10140738512519773, -0.145124952968588, 0.06272515643259997], "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550519.649457, "clase": "B"}
+{"id": "UI_b9e67bb368", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550521.220956, "posicion_observada_m": [0.10140738512519773, -0.145124952968588, 0.06272515643259997], "conteos": {"A": 4, "B": 4}, "clase": "B"}
+{"id": "UI_4cf905ac7a", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550522.5502484, "ancho_mm": 30.0, "largo_mm": 36.0}
+{"id": "UI_4cf905ac7a", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550522.6121552}
+{"id": "UI_4cf905ac7a", "fase": "predicho", "detalle": "Destino elegido por el modelo: A", "backend": "gazebo_pick_place", "timestamp": 1792550523.1344883, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550523.1352115, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550524.2033966, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550525.7572598, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550527.5123646, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550528.6015995, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550530.3763473, "altura_observada_m": 0.17000429771332448, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550530.376961, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550533.5198896, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "colocada", "detalle": "Caja observada dentro de la categoría A", "backend": "gazebo_pick_place", "timestamp": 1792550536.8837442, "posicion_observada_m": [0.09580355913670639, 0.1502207701879477, 0.07098437731165563], "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550536.8843856, "clase": "A"}
+{"id": "UI_4cf905ac7a", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550538.4381123, "posicion_observada_m": [0.09580355913670639, 0.1502207701879477, 0.07098437731165563], "conteos": {"A": 5, "B": 4}, "clase": "A"}
+{"id": "UI_beb620d108", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550539.6880312, "ancho_mm": 34.0, "largo_mm": 33.0}
+{"id": "UI_beb620d108", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550539.870547}
+{"id": "UI_beb620d108", "fase": "predicho", "detalle": "Destino elegido por el modelo: B", "backend": "gazebo_pick_place", "timestamp": 1792550540.3924272, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550540.393195, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550541.461241, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "descendiendo", "detalle": "Descendiendo hasta la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550543.032605, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "cerrando", "detalle": "Cerrando el gripper.", "backend": "gazebo_pick_place", "timestamp": 1792550544.7863266, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "sujeta", "detalle": "Caja sujeta mediante unión ideal temporal.", "backend": "gazebo_pick_place", "timestamp": 1792550545.8760037, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "elevada", "detalle": "Elevación de la caja confirmada.", "backend": "gazebo_pick_place", "timestamp": 1792550547.6505144, "altura_observada_m": 0.1699871859208835, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "trasladando", "detalle": "Trasladando la caja a la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550547.6510546, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "soltando", "detalle": "Abriendo la pinza y liberando la caja.", "backend": "gazebo_pick_place", "timestamp": 1792550550.7931948, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "colocada", "detalle": "Caja observada dentro de la categoría B", "backend": "gazebo_pick_place", "timestamp": 1792550554.1581593, "posicion_observada_m": [0.09962202833984932, -0.15289903288197287, 0.07026819618059942], "clase": "B"}
+{"id": "UI_beb620d108", "fase": "retornando", "detalle": "Regresando a la posición de espera.", "backend": "gazebo_pick_place", "timestamp": 1792550554.1588664, "clase": "B"}
+{"id": "UI_beb620d108", "fase": "completado", "detalle": "Proceso terminado. Puedes introducir otra pieza.", "backend": "gazebo_pick_place", "timestamp": 1792550555.73053, "posicion_observada_m": [0.09962202833984932, -0.15289903288197287, 0.07026819618059942], "conteos": {"A": 5, "B": 5}, "clase": "B"}
+{"id": "UI_6bc6e68508", "fase": "creando", "detalle": "Creando caja de cartón con las dimensiones introducidas.", "backend": "gazebo_pick_place", "timestamp": 1792550643.7258177, "ancho_mm": 20.0, "largo_mm": 45.0}
+{"id": "UI_6bc6e68508", "fase": "clasificando", "detalle": "Consultando el modelo de regresión logística.", "backend": "gazebo_pick_place", "timestamp": 1792550643.9483178}
+{"id": "UI_6bc6e68508", "fase": "predicho", "detalle": "Destino elegido por el modelo: A", "backend": "gazebo_pick_place", "timestamp": 1792550644.4699514, "clase": "A"}
+{"id": "UI_6bc6e68508", "fase": "abriendo", "detalle": "Abriendo la pinza.", "backend": "gazebo_pick_place", "timestamp": 1792550644.4706638, "clase": "A"}
+{"id": "UI_6bc6e68508", "fase": "aproximando", "detalle": "Aproximando el gripper a la zona de entrada.", "backend": "gazebo_pick_place", "timestamp": 1792550645.539197, "clase": "A"}
+{"id": "UI_6bc6e68508", "fase": "error", "detalle": "Operación detenida por el usuario.", "backend": "gazebo_pick_place", "timestamp": 1792550645.5809412, "clase": "A"}

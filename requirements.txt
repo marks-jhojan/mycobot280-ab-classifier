@@ -1,0 +1,8 @@
+# Compatibles con Python 3.10 (Humble). Entrenar y ejecutar en el mismo entorno.
+numpy>=1.23.5,<3
+pandas>=1.5.3,<3
+scikit-learn==1.5.2
+joblib>=1.2,<2
+matplotlib>=3.6,<4
+jupyterlab>=4,<5
+PyYAML>=6,<7
